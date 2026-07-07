@@ -1,0 +1,7 @@
+/mnt/d/work/lecture1/client1/build/CMakeFiles/test.dir
+/mnt/d/work/lecture1/client1/build/CMakeFiles/edit_cache.dir
+/mnt/d/work/lecture1/client1/build/CMakeFiles/rebuild_cache.dir
+/mnt/d/work/lecture1/client1/build/tests/CMakeFiles/camera_client_tests.dir
+/mnt/d/work/lecture1/client1/build/tests/CMakeFiles/test.dir
+/mnt/d/work/lecture1/client1/build/tests/CMakeFiles/edit_cache.dir
+/mnt/d/work/lecture1/client1/build/tests/CMakeFiles/rebuild_cache.dir
